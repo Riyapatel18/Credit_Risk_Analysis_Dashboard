@@ -76,6 +76,8 @@ Excel/CSV → Python → MySQL → SQL → Power BI Dashboard
 ---
 
 ## Project Screenshots
+<img width="1144" height="689" alt="image" src="https://github.com/user-attachments/assets/672822c5-c7c1-49ea-9f1b-2752bdfcbdb2" />
+<img width="1132" height="684" alt="image" src="https://github.com/user-attachments/assets/01d3ec32-ef3e-4467-af12-ffe92bd4f0d9" />
 
 
 
